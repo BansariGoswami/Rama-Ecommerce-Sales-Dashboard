@@ -31,10 +31,6 @@ It provides an overview of sales performance, profit trends, product categories,
 - Data Visualization
 - Interactive Dashboards
 
-## Dashboard Preview
-
-![Rama E-Commerce Sales Dashboard](dashboard-screenshot.png)
-
 ## Key Learnings
 
 - Creating interactive dashboards using Power BI.
